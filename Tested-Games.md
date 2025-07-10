@@ -4,9 +4,6 @@
 |:------:|:--------------|:-----------|:------|:--:|:-----:|:------|
 | ✅ | Tetris (World) (Rev 1) | Tetris | 46DF91AD | ✅ | ✅ | - |
 
-
-***
-
 ### Legend
 * ✅ Working / Yes
 * ❌ Not Working / No
