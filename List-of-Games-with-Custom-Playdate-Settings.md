@@ -1,5 +1,3 @@
-# List of Games with Custom Playdate Settings
-
 This page is automatically generated from the C scripts in the repository.
 
 ## Stable
