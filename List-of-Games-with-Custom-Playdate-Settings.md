@@ -1,5 +1,3 @@
-This page is automatically generated from the C scripts in the repository.
-
 ## Stable
 
 | Game | Features | Source |
@@ -22,4 +20,7 @@ This page is automatically generated from the C scripts in the repository.
 | MEGAMAN5 | - Experimental: Performance is poor and crank indicator hidden.<br>- Moves HUD to be on the sides, like the NES ones<br>Created by: NaOH (Sodium Hydroxide) | [mmv.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/mmv.c) |
 
 ---
+
+This page is automatically generated from the C scripts in the repository.
+
 *Last updated: 2026-04-17 for development by GitHub Actions*
