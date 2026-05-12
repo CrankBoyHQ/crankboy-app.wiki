@@ -5,10 +5,9 @@
 | CASTLEVANIA2 BEL | - Widescreen display<br>- Can press Ⓐ or Ⓑ in most situations where Start/Select would be needed.<br>- Automatically enables frame blending in certain rooms where flicker is used to imitate transparency<br>Created by: NaOH (Sodium Hydroxide) | [cv2_belmonts_revenge.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/cv2_belmonts_revenge.c) |
 | KIRBY DREAM LAND | - HUD is now on the side of the screen, to take advantage of widescreen.<br>- Full aspect ratio; no vertical squishing.<br>- Use the crank to flap!<br>- Start/Select buttons are no longer required anywhere.<br>Created by: NaOH (Sodium Hydroxide) | [kirby_dreamland.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/kirby_dreamland.c) |
 | METROID2 | - Adds a map!<br>- Widescreen HUD<br>- Missiles controlled by crank<br>- Start/select not needed anymore<br>- Optional: cycle collected beams with crank<br>Not likely to be compatible with extensive ROMhacks.<br>Created by: NaOH (Sodium Hydroxide)<br>Special thanks: Metroid Reverse Engineering Team | [met2.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/met2.c) |
-| PM_CRYSTAL | - Minor performance optimizations. | [pokecrystal.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/pokecrystal.c) |
 | STREET FIGHTER 2 | - Lifebars are moved to the sidebars for clean 2x scaling.<br>- Set the round timer position in Settings (permanent) or the menu (session only).<br>- Press Ⓐ on the Title and Continue screen instead of Start.<br>- Press Ⓑ on the Options screen instead of Start to return.<br>Created by: stonerl | [street_fighter_2.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/street_fighter_2.c) |
 | TRAX | - Crank aims the turret in 8 directions.<br>- Press Ⓐ in-game to toggle autofire.<br>- Crank docked falls back to default controls.<br>Created by: stonerl | [trax.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/trax.c) |
-| TRIP WORLD | - Moves HUD to sidebar<br>- Can press Ⓐ or Ⓑ in most situations where Start/Select would be needed.<br>- Automatically enables frame blending while under water (flicker transparency effect)<br>.<br>Created by: NaOH (Sodium Hydroxide) | [trip_world.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/trip_world.c) |
+| TRIP WORLD | - Moves HUD to sidebar<br>- Can press Ⓐ or Ⓑ in most situations where Start/Select would be needed.<br>- Automatically enables frame blending while under water (flicker transparency effect).<br>Created by: NaOH (Sodium Hydroxide) | [trip_world.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/trip_world.c) |
 | ZELDA | - HUD is now on the side of the screen, to take advantage of widescreen.<br>- Full aspect ratio; no vertical squishing.<br>- Open save menu with Start + Select only.<br>- In fishing mini-game: CCW Crank = Reel, CW Crank = Cast.<br>- Intro cutscene can be skipped with Ⓐ.<br>Created by: NaOH (Sodium Hydroxide) and stonerl<br>Special Thanks: pret (disassembly ref.) | [links_awakening.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/links_awakening.c) |
 
 ## Experimental
@@ -23,4 +22,4 @@
 
 This page is automatically generated from the C scripts in the repository.
 
-*Last updated: 2026-04-17 for development by GitHub Actions*
+*Last updated: 2026-05-12 for v2.0.1 by GitHub Actions*
