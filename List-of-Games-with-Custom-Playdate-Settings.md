@@ -22,4 +22,4 @@
 
 This page is automatically generated from the C scripts in the repository.
 
-*Last updated: 2026-05-12 for v2.0.1 by GitHub Actions*
+*Last updated: 2026-05-14 for v2.0.2 by GitHub Actions*
