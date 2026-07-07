@@ -2,6 +2,9 @@
 
 | Game | Features | Source |
 |------|----------|--------|
+| BEAT MANIA GB | Forces CGB mode. Game header claims GBC support but ROM is not DMG-compatible. | [beatmania.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/beatmania.c) |
+| BEAT MANIA2A2GJ | Forces CGB mode. Game header claims GBC support but ROM is not DMG-compatible. | [beatmania.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/beatmania.c) |
+| BEAT MANIA3B3GJ | Forces CGB mode. Game header claims GBC support but ROM is not DMG-compatible. | [beatmania.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/beatmania.c) |
 | CASTLEVANIA2 BEL | - Widescreen display<br>- Can press Ⓐ or Ⓑ in most situations where Start/Select would be needed.<br>- Enables frame blending globally (flicker transparency effect)<br>Created by: NaOH (Sodium Hydroxide) | [cv2_belmonts_revenge.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/cv2_belmonts_revenge.c) |
 | HOSHINOKA-BI | - HUD is now on the side of the screen, to take advantage of widescreen.<br>- Full aspect ratio; no vertical squishing.<br>- Use the crank to flap!<br>- Start/Select buttons are no longer required anywhere.<br>Created by: NaOH (Sodium Hydroxide) | [kirby_dreamland.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/kirby_dreamland.c) |
 | KIRBY DREAM LAND | - HUD is now on the side of the screen, to take advantage of widescreen.<br>- Full aspect ratio; no vertical squishing.<br>- Use the crank to flap!<br>- Start/Select buttons are no longer required anywhere.<br>Created by: NaOH (Sodium Hydroxide) | [kirby_dreamland.c](https://github.com/CrankBoyHQ/crankboy-app/blob/master/src/cscripts/kirby_dreamland.c) |
@@ -23,4 +26,4 @@
 
 This page is automatically generated from the C scripts in the repository.
 
-*Last updated: 2026-06-23 for v2.1.1 by GitHub Actions*
+*Last updated: 2026-07-07 for v2.2.0 by GitHub Actions*
