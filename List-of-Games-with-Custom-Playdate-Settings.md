@@ -26,4 +26,4 @@
 
 This page is automatically generated from the C scripts in the repository.
 
-*Last updated: 2026-07-07 for v2.2.0 by GitHub Actions*
+*Last updated: 2026-07-11 for v2.2.1 by GitHub Actions*
